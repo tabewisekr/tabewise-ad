@@ -1,0 +1,12 @@
+{
+  "latest_version": "1.0.0",
+  "minimum_supported_version": "1.0.0",
+  "update_available": false,
+  "force_update": false,
+  "release_date": "",
+  "update_title": "TABEWISE Update",
+  "update_message": "A new version of TABEWISE is available. Update the app to enjoy the latest improvements.",
+  "update_message_ko": "TabeWise(타베와이즈)의 새 버전이 나왔습니다. 최신 개선 사항을 이용하려면 앱을 업데이트해 주세요.",
+  "android_store_url": "",
+  "ios_store_url": ""
+}

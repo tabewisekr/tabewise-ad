@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Banner 1",
+    "ads": false,
+    "banner_url": "https://raw.githubusercontent.com/tabewisekr/tabewise-ad/refs/heads/main/offer/banner-1-ingredients.jpg",
+    "link_url": "https://tabewisekr.github.io/",
+    "start_datetime": "2026-10-01 09:00",
+    "expire_datetime": "2027-10-01 00:00"
+  },
+  {
+    "name": "Banner 2",
+    "ads": false,
+    "banner_url": "https://raw.githubusercontent.com/tabewisekr/tabewise-ad/refs/heads/main/offer/banner-2-unknown.jpg",
+    "link_url": "",
+    "start_datetime": "2026-10-01 09:00",
+    "expire_datetime": "2027-10-01 00:00"
+  }
+]
